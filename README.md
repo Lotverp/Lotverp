@@ -1,9 +1,3 @@
-## Hi 👋
-### My name is **Gabriel** 🚀.
-I'm **Italian** 🇮🇹 but I live in **Switzerland** 🇨🇭. <br>
-I'm passionate about **technology**💻
-<br>I love to share my projects with the world 🌍✨.
-
 ---
 
 <div align="center">
@@ -47,7 +41,7 @@ Editor    : Visual Studio Code
 ---
 
 <div align="center">
-  <a href="https://github.com/Lotverp/Lotverp/blob/main/donate.md" target="_blank">
+  <a href="buymeacoffee.com/Lotverp" target="_blank">
     <img src="https://img.shields.io/badge/Buy me a coffee-%23FFDD00?style=for-the-badge&logo=ko-fi&logoColor=black" height="40" alt="donate" />
   </a>
 
